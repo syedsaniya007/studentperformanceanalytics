@@ -1,0 +1,100 @@
+/* ---------- BACKGROUND ---------- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.bg-animation {
+    height: 100vh;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------- GLASS FORM CARD ---------- */
+.form-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    padding: 50px;
+    border-radius: 20px;
+    width: 420px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+/* ---------- TITLE ---------- */
+.form-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 30px;
+    animation: titleColorChange 8s infinite;
+}
+
+@keyframes titleColorChange {
+    0% {color:#00eaff;}
+    25% {color:#4facfe;}
+    50% {color:#7a5cff;}
+    75% {color:#ff7ad9;}
+    100% {color:#00eaff;}
+}
+
+/* ---------- INPUTS ---------- */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+label {
+    margin-bottom: 5px;
+    color: #cfd9ff;
+    font-size: 14px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255,255,255,0.12);
+    color: white;
+    width: 100%;
+    appearance: none;
+}
+
+/* dropdown arrow custom */
+select {
+    cursor: pointer;
+}
+
+/* dropdown options (MOST IMPORTANT) */
+select option {
+    background: #203a43;
+    color: white;
+}
+
+/* when dropdown is focused */
+select:focus {
+    box-shadow: 0 0 10px rgba(0,195,255,0.5);
+}
+
+/* ---------- BUTTON ---------- */
+.predict-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(90deg,#00c3ff,#7a00ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.predict-btn:hover {
+    transform: scale(1.05);
+}

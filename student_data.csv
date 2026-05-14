@@ -1,0 +1,15 @@
+study_hours,attendance,exam_days,internal_marks,participation,performance
+1,50,1,10,Low,At Risk
+2,55,1,12,Low,At Risk
+3,60,1,15,Medium,Average
+4,65,1,16,Medium,Average
+5,70,2,18,Medium,Good
+6,75,2,20,High,Good
+7,80,2,22,High,Excellent
+8,85,3,25,High,Excellent
+2,58,1,11,Low,At Risk
+3,62,1,14,Medium,Average
+5,72,2,19,Medium,Good
+7,88,3,26,High,Excellent
+4,66,2,17,Medium,Good
+6,78,2,21,High,Excellent

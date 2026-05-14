@@ -1,0 +1,65 @@
+/* ---------- PAGE BACKGROUND ---------- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.bg-animation {
+    height: 100vh;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------- RESULT CARD ---------- */
+.result-card {
+    width: 520px;
+    padding: 50px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    background: rgba(255,255,255,0.05);
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+/* ---------- TITLES ---------- */
+.title {
+    font-size: 42px;
+    color: #00eaff;
+    margin-bottom: 10px;
+}
+
+.result-text {
+    font-size: 32px;
+    color: #7a5cff;
+    margin-bottom: 25px;
+}
+
+/* ---------- TYPING TEXT ---------- */
+#typing-box {
+    text-align: left;
+    white-space: pre-line;   /* IMPORTANT for new lines */
+    line-height: 1.8;
+    font-size: 18px;
+    color: #e0e8ff;
+    margin-top: 15px;
+    min-height: 180px;
+}
+
+/* ---------- BUTTON ---------- */
+.home-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(90deg,#00c3ff,#7a00ff);
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    transform: scale(1.05);
+}

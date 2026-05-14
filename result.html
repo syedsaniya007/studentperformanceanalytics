@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+
+<body class="bg-animation">
+
+    <div class="result-card">
+
+        <h1 class="title">Prediction Result</h1>
+
+        <h2 class="result-text">{{ prediction }}</h2>
+
+        <!-- Typing animation text -->
+        <div id="typing-box"></div>
+
+        <a href="/" class="home-btn">Go Home</a>
+
+    </div>
+
+<script>
+const message = `{{ advice }}`;
+let i = 0;
+let speed = 25;
+
+function typeWriter() {
+    if (i < message.length) {
+        document.getElementById("typing-box").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+    }
+}
+
+window.onload = typeWriter;
+</script>
+
+</body>
+</html>

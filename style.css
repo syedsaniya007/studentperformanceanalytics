@@ -1,0 +1,84 @@
+/* ---------- RESET ---------- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+}
+
+/* ---------- BACKGROUND ---------- */
+.bg-animation {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------- CONTAINER CARD ---------- */
+.container {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+/* ---------- TITLE ---------- */
+.title {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+    white-space: nowrap;            /* keep heading in one line */
+    animation: titleColorChange 9s infinite;   /* only color animation */
+}
+
+/* 🌈 Aesthetic neon color animation */
+@keyframes titleColorChange {
+    0%   { color: #00eaff; }
+    25%  { color: #4facfe; }
+    50%  { color: #7a5cff; }
+    75%  { color: #ff7ad9; }
+    100% { color: #00eaff; }
+}
+
+/* ---------- BUTTON ---------- */
+.start-btn {
+    padding: 15px 40px;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#00c3ff,#7a00ff);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.start-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+.btn-group{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.plan-btn{
+    padding:15px 28px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    color:white;
+    cursor:pointer;
+    background:linear-gradient(90deg,#ff7e5f,#ff9966);
+    transition:0.3s;
+}
+
+.plan-btn:hover{
+    transform:scale(1.1);
+}
